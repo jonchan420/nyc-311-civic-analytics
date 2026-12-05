@@ -1,8 +1,8 @@
 split,model,period_start,period_end,months,MAE,RMSE,MAPE,WAPE
-validation,baseline_previous_month,2025-01,2025-12,12,25912,34513,8.82,8.51
-validation,baseline_seasonal_lag12,2025-01,2025-12,12,17204,22959,5.44,5.65
-validation,linear_regression,2025-01,2025-12,12,22295,27713,7.19,7.32
-validation,gradient_boosting,2025-01,2025-12,12,19704,25331,6.25,6.47
-test,baseline_seasonal_lag12,2026-01,2026-10,10,31986,38735,9.62,9.58
-test,linear_regression,2026-01,2026-10,10,18296,21557,5.44,5.48
-test,gradient_boosting,2026-01,2026-10,10,23992,28710,7.06,7.19
+validation,baseline_previous_month,2025-01,2025-12,12,25913,34517,8.82,8.51
+validation,baseline_seasonal_lag12,2025-01,2025-12,12,17193,22952,5.44,5.64
+validation,linear_regression,2025-01,2025-12,12,22292,27708,7.18,7.32
+validation,gradient_boosting,2025-01,2025-12,12,19706,25367,6.25,6.47
+test,baseline_seasonal_lag12,2026-01,2026-11,11,31544,37830,9.49,9.45
+test,linear_regression,2026-01,2026-11,11,17130,20605,5.1,5.13
+test,gradient_boosting,2026-01,2026-11,11,23737,28056,7.0,7.11
